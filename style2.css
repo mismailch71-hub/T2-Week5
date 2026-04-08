@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif ;
+}
+
+body {
+    min-height: 100vh;
+    background:url(1.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 100px;
+}
+
+.logo {
+    color: red;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.menu a {
+    text-decoration: none;
+    color: red;
+    margin-left: 20px;
+    padding: 8px 15px;
+    border-radius: 20px;
+}
+
+.menu a:hover {
+    background: black;
+    color: lime;
+}
+
+.hero {
+   text-align: center;
+   padding: 120px 20px;
+   color: lime;
+   border-bottom: 3px solid black;
+}
+
+.haro h1 {
+    margin-bottom: 15px;
+}
+
+.hero p{
+    margin-bottom: 20px;
+}
+
+.btn {
+    padding: 10px 20px;
+    border: 2px red;
+    background: transparent;
+    color: red;
+}
+
+.btn:hover {
+    background: black;
+    color: lime;
+}
+
+.content {
+    display: flex;
+    justify-content: space-around;
+    padding: 40px;
+}
+
+.card {
+    background: transparent;
+    padding: 20px;
+    width: 30%;
+    text-align: center;
+    border: 2px  red;
+    margin: 10px;
+    color: red;
+}
+
+.card:hover {
+    background: black;
+    color: lime;
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: black;
+    color: white;
+    margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+    .content {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 80%;
+    }
+
+    .navbar {
+        flex-direction: column;
+    }
+}
